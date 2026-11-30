@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-01",
+ "main": "Дата Дня открытых дверей будет объявлена",
+ "events": [
+  {
+   "date": "2026-11-05",
+   "when": "05 ноября, 19:00",
+   "format": "Дистанционно",
+   "direction": "Социология",
+   "title": "Программы по направлению подготовки «Социология»",
+   "institute": "Институт общественных наук (ИОН)",
+   "register": "https://ion.ranepa.ru/open-day/programmy-bakalavriata-filosofsko-sotsiologicheskogo-fakulteta/",
+   "url": "https://www.ranepa.ru/dni-otkrytykh-dverey/programm-po-napravleniyu-podgotovki-sotsiologiya/"
+  },
+  {
+   "date": "2026-11-07",
+   "when": "07 ноября, 19:00",
+   "format": "Дистанционно",
+   "direction": "Юриспруденция",
+   "title": "Программа бакалавриата «Юриспруденция (с углубленным изучением юридического английского языка и общего права)»",
+   "institute": "Институт права и национальной безопасности (ИПНБ)",
+   "register": "https://forms.yandex.ru/u/6ace64e9902902a60846a91a/",
+   "url": "https://www.ranepa.ru/dni-otkrytykh-dverey/programma-bakalavriata-yurisprudentsiya-s-uglublennym-izucheniem-angliyskogo-yuridicheskogo-yazyka-i/"
+  }
+ ]
+}

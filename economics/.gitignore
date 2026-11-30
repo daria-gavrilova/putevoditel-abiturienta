@@ -1,0 +1,7 @@
+result.md
+result.csv
+charts/
+__pycache__/
+leads*.csv
+leads*.xls
+leads*.xlsx
